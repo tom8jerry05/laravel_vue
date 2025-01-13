@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import Nav from '@/Shared/Nav.vue';
+
 defineProps<{
   name: string,
   frameworks: [string]
@@ -7,12 +9,5 @@ defineProps<{
 
 <template>
 <h1>Hello, {{ name }}</h1>
-<p>In this series, we will use the following frameworks:</p>
-
-<ul>
-    <li v-for="framework in frameworks">
-        {{ framework }}
-    </li>
-</ul>
-
+<Nav />
 </template>
